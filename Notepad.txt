@@ -1,0 +1,16 @@
+Disease-Gene Association Prediction using Graph Attention Networks (GAT)
+
+Dataset:
+- 21,357 disease-gene associations
+- 519 diseases
+- 7,294 genes
+
+Model:
+- Graph Attention Network (GAT)
+- Link Prediction
+
+Results:
+- Accuracy: 68.98%
+- Precision: 63.63%
+- Recall: 88.64%
+- F1 Score: 74.08%
